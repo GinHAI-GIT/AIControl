@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/GinHAI-GIT/AIControl/releases/download/v1.5/aicontrol-v1.5.apk","version":"1.5","notes":"v1.5：修复自动检测卡在等待作答界面：目标应用包名支持填应用名（如 学习通）；小窗浮层在前台时也能从其他窗口检测作答页。"}
+{"apkUrl":"https://github.com/GinHAI-GIT/AIControl/releases/download/v1.6/aicontrol-v1.6.apk","version":"1.6","notes":"v1.6：选择题先点正确选项、确认变蓝后才允许点下一题；没选中就直接点下一题会被拦截。"}
