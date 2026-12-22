@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/GinHAI-GIT/AIControl/releases/download/v1.4/aicontrol-v1.4.apk","version":"1.4","notes":"v1.4：新增联网检查更新按钮（自动下载并调起系统安装）；对话窗口、自动检测作答界面、最大步数 9999 保持可用。"}
+{"apkUrl":"https://github.com/GinHAI-GIT/AIControl/releases/download/v1.5/aicontrol-v1.5.apk","version":"1.5","notes":"v1.5：修复自动检测卡在等待作答界面：目标应用包名支持填应用名（如 学习通）；小窗浮层在前台时也能从其他窗口检测作答页。"}
