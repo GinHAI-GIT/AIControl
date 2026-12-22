@@ -1,1 +1,1 @@
-{"apkUrl":"https://github.com/GinHAI-GIT/AIControl/releases/download/v1.7/aicontrol-v1.7.apk","version":"1.7","notes":"v1.7：最大步数上限 99999；选择题先点正确选项、确认变蓝后才允许下一题。"}
+{"apkUrl":"https://github.com/GinHAI-GIT/AIControl/releases/download/v1.8/aicontrol-v1.8.apk","version":"1.8","notes":"v1.8：内置毛概题库 134 题 + 慢速防漏题。① 题库题干完全一致时注入标准答案，并按选项文字内容匹配（选项乱序也不怕）；② 屏幕转圈/加载中/画面还在动时持续等待，彻底稳住才作答；③ 答题后确认选项变蓝、点下一题后确认屏幕变化；重复动作改为暂停重读屏；④ 点开始执行后自动最小化到后台；⑤ 最大步数 99999。"}
